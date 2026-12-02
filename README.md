@@ -1,6 +1,6 @@
 # Next.js News Application
 
-News showcase application using Next.js
+News showcase application using Next.js 16.5.0
 
 ### Run the development server:
 
